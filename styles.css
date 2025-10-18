@@ -1,0 +1,37 @@
+ @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+ *{
+    font-family: Roboto;
+
+
+ }
+ body {
+    margin : 20px ;
+    
+    
+ }
+.avater{
+    width: 200px;
+    border: 2px solid black ;
+    border-radius: 7%;
+    
+}
+.card {
+    width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px; 
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: rgb(183, 144, 247);
+}
+.italic {
+    font-style: italic;
+}
+.border-blue {
+    
+    border-bottom: 10px solid pink;
+    
+    
+}
